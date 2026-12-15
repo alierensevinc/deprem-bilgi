@@ -35,7 +35,7 @@
 
                 <h2>Tanımlar</h2>
                 <ul>
-                    <li><strong>Uygulama</strong>, iPhone için sunulan Deprem Haritası yazılımını ifade eder.</li>
+                    <li><strong>Uygulama</strong>, iPhone ve Android için sunulan Deprem Haritası yazılımını ifade eder.</li>
                     <li><strong>Ülke</strong>, Türkiye anlamına gelir.</li>
                     <li><strong>Cihaz</strong>, Hizmete erişebilen akıllı telefon veya tablet gibi her türlü cihazdır.</li>
                     <li><strong>Kişisel Veri</strong>, kimliği belirli veya belirlenebilir bir kişiye ilişkin her türlü bilgidir.</li>
@@ -51,11 +51,11 @@
                 <p>Hizmeti kullandığınızda cihaz modeli, işletim sistemi sürümü, dil, çökme raporları ve genel kullanım olayları gibi sınırlı teknik bilgiler otomatik olarak toplanabilir. Bu bilgiler sizi doğrudan tanımlamaz ve Hizmetin çalışmasını sağlamak ve geliştirmek için kullanılır.</p>
 
                 <h3>Reklamlar</h3>
-                <p>Hizmet, Google AdMob tarafından sağlanan reklamlar gösterir. AdMob, reklamları sunmak ve ölçmek için cihazınızın reklam kimliğini (IDFA), IP adresinizi, yaklaşık konumunuzu ve reklam etkileşim verilerini toplayabilir. iOS'ta kişiselleştirilmiş reklamlar yalnızca Apple'ın Uygulama İzleme Şeffaflığı (ATT) penceresinde izin verirseniz gösterilir; bu tercihi istediğiniz zaman Ayarlar &gt; Gizlilik ve Güvenlik &gt; İzleme bölümünden değiştirebilirsiniz. Ayrıntılar için <a href="https://policies.google.com/technologies/ads?hl=tr" target="_blank" rel="noopener">Google'ın reklam politikasına</a> bakabilirsiniz.</p>
+                <p>Hizmet, Google AdMob tarafından sağlanan reklamlar gösterir. AdMob, reklamları sunmak ve ölçmek için cihazınızın reklam kimliğini (iOS'ta IDFA, Android'de reklam kimliği), IP adresinizi, yaklaşık konumunuzu ve reklam etkileşim verilerini toplayabilir. iOS'ta kişiselleştirilmiş reklamlar yalnızca Apple'ın Uygulama İzleme Şeffaflığı (ATT) penceresinde izin verirseniz gösterilir; bu tercihi istediğiniz zaman Ayarlar &gt; Gizlilik ve Güvenlik &gt; İzleme bölümünden değiştirebilirsiniz. Android'de Uygulamanın gösterdiği onay formundan kişiselleştirilmiş veya kişiselleştirilmemiş reklamları seçebilir, reklam kimliğinizi cihaz ayarlarından sıfırlayabilir ya da silebilirsiniz. Ayrıntılar için <a href="https://policies.google.com/technologies/ads?hl=tr" target="_blank" rel="noopener">Google'ın reklam politikasına</a> bakabilirsiniz.</p>
 
                 <h3>Bildirimler</h3>
                 <p>Bildirimlere izin verirseniz Uygulama size 3.0 ve üzeri yeni depremler için anlık bildirimler gönderebilir. Bildirimleri istediğiniz zaman cihaz ayarlarınızdan kapatabilirsiniz.</p>
-                <p>Anlık bildirimleri iletebilmek için cihazınızın Apple anlık bildirim belirteci (APNs token) ve bildirim tercihiniz, Supabase üzerinde barındırılan sunucumuza kaydedilir. Bu belirteç sizi kişisel olarak tanımlamaz ve yalnızca bildirim göndermek için kullanılır. Bildirimleri Uygulama içinden kapattığınızda kaydınız pasif hale getirilir.</p>
+                <p>Anlık bildirimleri iletebilmek için cihazınızın anlık bildirim belirteci (iOS'ta Apple APNs, Android'de Firebase Cloud Messaging belirteci) ve bildirim tercihiniz, Supabase üzerinde barındırılan sunucumuza kaydedilir. Bu belirteç sizi kişisel olarak tanımlamaz ve yalnızca bildirim göndermek için kullanılır. Bildirimleri Uygulama içinden kapattığınızda kaydınız pasif hale getirilir.</p>
 
                 <h2>Bilgileri Nasıl Kullanırız</h2>
                 <ul>
@@ -70,7 +70,9 @@
                 <p>Hizmet, her biri kendi gizlilik politikasına sahip aşağıdaki üçüncü taraflara dayanır:</p>
                 <ul>
                     <li><a href="https://www.apple.com/tr/legal/privacy/" target="_blank" rel="noopener">Apple App Store</a></li>
+                    <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play</a></li>
                     <li><a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase (bildirim kaydı)</a></li>
+                    <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Cloud Messaging (Android bildirimleri)</a></li>
                     <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google AdMob</a></li>
                 </ul>
 
@@ -100,6 +102,7 @@
             <a href="index.html" class="brand"><img src="assets/icon.png" alt="">Deprem Haritası</a>
             <nav aria-label="Alt menü">
                 <a href="https://apps.apple.com/app/id6755038692">App Store</a>
+                <a href="https://play.google.com/store/apps/details?id=com.sevincaeren.deprembilgi">Google Play</a>
                 <a href="privacy-policy.html">Gizlilik Politikası</a>
                 <a href="terms-and-conditions.html">Kullanım Koşulları</a>
                 <a href="support.html">Destek</a>

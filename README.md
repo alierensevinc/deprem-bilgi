@@ -5,6 +5,7 @@
 > **AFAD ve Kandilli kayıtlarını tek, sade bir arayüzde birleştirir; 3.0 ve üzeri depremleri uygulama kapalıyken bile bildirir.**
 
 [![App Store'dan İndirin](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/app/id6755038692)
+[![Google Play'den edinin](https://play.google.com/intl/en_us/badges/static/images/badges/tr_badge_web_generic.png)](https://play.google.com/store/apps/details?id=com.sevincaeren.deprembilgi)
 
 ## Özellikler
 
