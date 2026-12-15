@@ -1,109 +1,113 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — Deprem Haritası</title>
-  <meta name="theme-color" content="#e25e56">
-  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gizlilik Politikası · Deprem Haritası</title>
+    <meta name="description" content="Deprem Haritası gizlilik politikası.">
+    <meta name="theme-color" content="#F3F4F6">
+    <link rel="icon" type="image/png" href="assets/icon.png">
+    <link rel="apple-touch-icon" href="assets/icon.png">
+    <link rel="preload" href="assets/fonts/Montserrat-Bold.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-  <header class="navbar">
-    <div class="container nav-inner">
-      <a href="index.html" class="brand">
-        <img src="assets/icon.png" alt="Deprem Haritası ikonu" class="brand-icon">
-        <span>Deprem Haritası</span>
-      </a>
-      <a href="index.html" class="nav-cta">Ana Sayfa</a>
-    </div>
-  </header>
 
-  <main class="prose-wrap">
-    <div class="container">
-      <article class="prose-card">
-        <h1>Privacy Policy</h1>
-        <p class="prose-updated">Last updated: December 4, 2026</p>
+    <header class="nav">
+        <div class="wrap">
+            <a href="index.html" class="brand"><img src="assets/icon.png" alt="">Deprem Haritası</a>
+            <nav class="nav-links" aria-label="Ana menü">
+                <a href="index.html">Ana Sayfa</a>
+                <a class="btn" href="https://apps.apple.com/app/id6755038692">İndir</a>
+            </nav>
+        </div>
+    </header>
 
-        <p>
-          This Privacy Policy explains how <strong>Deprem Haritası</strong> ("the Application", "We", "Us", or "Our"),
-          developed by Ali Eren Sevinç, handles information when You use the iOS application.
-        </p>
+    <main class="legal">
+        <div class="wrap">
+            <article>
+                <h1>Gizlilik Politikası</h1>
+                <p class="updated">Son güncelleme: 15 Aralık 2026</p>
 
-        <h2>1. No Account or Location Data Collected</h2>
-        <p>
-          The Application does not require user registration or login, and it does <strong>not</strong> request, access,
-          or collect Your GPS or approximate location data.
-        </p>
+                <p>Bu Gizlilik Politikası, Ali Eren Sevinç (&quot;biz&quot;) tarafından geliştirilen Deprem Haritası mobil uygulamasını (&quot;Uygulama&quot; veya &quot;Hizmet&quot;) kullandığınızda bilgilerinizin nasıl işlendiğini açıklar. Hizmeti kullanarak bilgilerin bu Gizlilik Politikası'na uygun şekilde toplanmasını ve kullanılmasını kabul etmiş olursunuz.</p>
 
-        <h2>2. Push Notifications (Apple APNs)</h2>
-        <p>
-          If You choose to enable earthquake alerts (magnitude 3.0 and above) in Settings, the Application requests
-          permission from iOS and registers Your anonymous Apple Push Notification service (APNs) device token with Our
-          backend service (hosted on Supabase) solely to deliver earthquake alerts.
-        </p>
-        <ul>
-          <li>No name, email address, phone number, or location is linked to Your push token.</li>
-          <li>When You turn off alerts in Settings, Your device token is deleted from Our database.</li>
-        </ul>
+                <h2>Tanımlar</h2>
+                <ul>
+                    <li><strong>Uygulama</strong>, iPhone için sunulan Deprem Haritası yazılımını ifade eder.</li>
+                    <li><strong>Ülke</strong>, Türkiye anlamına gelir.</li>
+                    <li><strong>Cihaz</strong>, Hizmete erişebilen akıllı telefon veya tablet gibi her türlü cihazdır.</li>
+                    <li><strong>Kişisel Veri</strong>, kimliği belirli veya belirlenebilir bir kişiye ilişkin her türlü bilgidir.</li>
+                    <li><strong>Hizmet Sağlayıcı</strong>, Hizmetin sunulmasına veya analizine yardımcı olmak üzere veri işleyen üçüncü taraflardır.</li>
+                    <li><strong>Siz</strong>, Hizmeti kullanan kişiyi ifade eder.</li>
+                </ul>
 
-        <h2>3. Advertising &amp; App Tracking Transparency (ATT)</h2>
-        <p>
-          The Application displays advertisements provided by <strong>Google AdMob</strong> to keep the service free.
-          Before loading any advertisements, the Application requests Your choice via Apple's App Tracking Transparency
-          (ATT) prompt:
-        </p>
-        <ul>
-          <li>If You grant permission, Google AdMob may use device advertising identifiers (IDFA) to show personalized ads.</li>
-          <li>If You decline, only non-personalized advertisements are requested.</li>
-        </ul>
-        <p>
-          You can change Your tracking preference at any time in iOS <em>Settings &gt; Privacy &amp; Security &gt; Tracking</em>.
-          For more details on how Google handles advertising data, please review
-          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.
-        </p>
+                <h2>Topladığımız Bilgiler</h2>
+                <h3>Cihazınızda Saklanan Veriler</h3>
+                <p>Bildirim tercihiniz, son yüklenen deprem listesi ve size bildirilen depremlerin kaydı Uygulama tarafından kaydedilir. Bu bilgiler yalnızca cihazınızda saklanır ve sunucularımıza gönderilmez. Uygulamayı sildiğinizde bu veriler de silinir.</p>
 
-        <h2>4. Data Retention &amp; Security</h2>
-        <p>
-          We retain only the minimal technical data required to operate push notifications. Invalid or expired push
-          tokens are automatically removed. All network communication between the Application, earthquake data sources,
-          and Our push server uses HTTPS encryption.
-        </p>
+                <h3>Kullanım ve Cihaz Verileri</h3>
+                <p>Hizmeti kullandığınızda cihaz modeli, işletim sistemi sürümü, dil, çökme raporları ve genel kullanım olayları gibi sınırlı teknik bilgiler otomatik olarak toplanabilir. Bu bilgiler sizi doğrudan tanımlamaz ve Hizmetin çalışmasını sağlamak ve geliştirmek için kullanılır.</p>
 
-        <h2>5. Children's Privacy</h2>
-        <p>
-          Our Service does not knowingly collect personally identifiable information from children under 13. If You
-          believe a child has provided personal information, please contact Us and We will promptly remove it.
-        </p>
+                <h3>Reklamlar</h3>
+                <p>Hizmet, Google AdMob tarafından sağlanan reklamlar gösterir. AdMob, reklamları sunmak ve ölçmek için cihazınızın reklam kimliğini (IDFA), IP adresinizi, yaklaşık konumunuzu ve reklam etkileşim verilerini toplayabilir. iOS'ta kişiselleştirilmiş reklamlar yalnızca Apple'ın Uygulama İzleme Şeffaflığı (ATT) penceresinde izin verirseniz gösterilir; bu tercihi istediğiniz zaman Ayarlar &gt; Gizlilik ve Güvenlik &gt; İzleme bölümünden değiştirebilirsiniz. Ayrıntılar için <a href="https://policies.google.com/technologies/ads?hl=tr" target="_blank" rel="noopener">Google'ın reklam politikasına</a> bakabilirsiniz.</p>
 
-        <h2>6. Changes to This Privacy Policy</h2>
-        <p>
-          We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated
-          revision date.
-        </p>
+                <h3>Bildirimler</h3>
+                <p>Bildirimlere izin verirseniz Uygulama size 3.0 ve üzeri yeni depremler için anlık bildirimler gönderebilir. Bildirimleri istediğiniz zaman cihaz ayarlarınızdan kapatabilirsiniz.</p>
+                <p>Anlık bildirimleri iletebilmek için cihazınızın Apple anlık bildirim belirteci (APNs token) ve bildirim tercihiniz, Supabase üzerinde barındırılan sunucumuza kaydedilir. Bu belirteç sizi kişisel olarak tanımlamaz ve yalnızca bildirim göndermek için kullanılır. Bildirimleri Uygulama içinden kapattığınızda kaydınız pasif hale getirilir.</p>
 
-        <h2>7. Contact Us</h2>
-        <p>
-          If You have any questions about this Privacy Policy, please contact Us by email at
-          <a href="mailto:sevinc.aeren@gmail.com">sevinc.aeren@gmail.com</a>.
-        </p>
-      </article>
-    </div>
-  </main>
+                <h2>Bilgileri Nasıl Kullanırız</h2>
+                <ul>
+                    <li>Hizmeti sunmak, sürdürmek ve geliştirmek için.</li>
+                    <li>Hataları gidermek ve Hizmetin kararlılığını izlemek için.</li>
+                    <li>Sorularınıza ve destek taleplerinize yanıt vermek için.</li>
+                    <li>Yasal yükümlülüklere uymak için.</li>
+                </ul>
+                <p>Kişisel Verilerinizi satmayız.</p>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <p class="footer-note">Deprem Haritası — Ali Eren Sevinç</p>
-      <div class="footer-links">
-        <a href="index.html">Ana Sayfa</a>
-        <a href="terms-and-conditions.html">Kullanım Koşulları</a>
-        <a href="mailto:sevinc.aeren@gmail.com">İletişim</a>
-      </div>
-    </div>
-  </footer>
+                <h2>Üçüncü Taraf Hizmetler</h2>
+                <p>Hizmet, her biri kendi gizlilik politikasına sahip aşağıdaki üçüncü taraflara dayanır:</p>
+                <ul>
+                    <li><a href="https://www.apple.com/tr/legal/privacy/" target="_blank" rel="noopener">Apple App Store</a></li>
+                    <li><a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase (bildirim kaydı)</a></li>
+                    <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google AdMob</a></li>
+                </ul>
+
+                <h2>Verilerin Saklanması ve Silinmesi</h2>
+                <p>Cihazınızda saklanan veriler, siz silene veya Uygulamayı kaldırana kadar orada kalır. Üçüncü taraf hizmetlerce işlenen veriler, ilgili hizmetin kendi saklama politikalarına göre tutulur. Hakkınızda tuttuğumuz Kişisel Verilere erişmek, bunları düzeltmek veya silmek için istediğiniz zaman bizimle iletişime geçebilirsiniz.</p>
+
+                <h2>Haklarınız</h2>
+                <p>Yaşadığınız yere bağlı olarak, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK), GDPR ve CCPA dahil olmak üzere, Kişisel Verilerinize erişme, bunları düzeltme, silme veya işlenmesini kısıtlama ve işlenmesine itiraz etme haklarına sahip olabilirsiniz. Bu haklarınızı kullanmak için aşağıdaki iletişim bilgilerinden bize ulaşabilirsiniz.</p>
+
+                <h2>Çocukların Gizliliği</h2>
+                <p>Hizmet 13 yaşın altındaki çocuklara yönelik değildir ve bilerek bu yaştaki çocuklardan Kişisel Veri toplamayız. Bir çocuğun bize Kişisel Veri sağladığını düşünüyorsanız lütfen bizimle iletişime geçin; bu verileri sileriz.</p>
+
+                <h2>Güvenlik</h2>
+                <p>Bilgilerinizi korumak için ticari olarak makul önlemler alırız; ancak internet üzerinden iletim veya elektronik depolama yöntemlerinin hiçbiri %100 güvenli değildir.</p>
+
+                <h2>Bu Gizlilik Politikasındaki Değişiklikler</h2>
+                <p>Bu Gizlilik Politikası'nı zaman zaman güncelleyebiliriz. Değişiklikler, &quot;Son güncelleme&quot; tarihi yenilenerek bu sayfada yayımlanır ve yayımlandıkları anda yürürlüğe girer.</p>
+
+                <h2>İletişim</h2>
+                <p>Bu Gizlilik Politikası hakkında sorularınız için bize e-posta ile ulaşabilirsiniz: <a href="mailto:sevinc.aeren@gmail.com">sevinc.aeren@gmail.com</a></p>
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap">
+            <a href="index.html" class="brand"><img src="assets/icon.png" alt="">Deprem Haritası</a>
+            <nav aria-label="Alt menü">
+                <a href="https://apps.apple.com/app/id6755038692">App Store</a>
+                <a href="privacy-policy.html">Gizlilik Politikası</a>
+                <a href="terms-and-conditions.html">Kullanım Koşulları</a>
+                <a href="mailto:sevinc.aeren@gmail.com">İletişim</a>
+            </nav>
+            <span>&copy; 2026 Ali Eren Sevinç</span>
+        </div>
+    </footer>
+
 </body>
+
 </html>

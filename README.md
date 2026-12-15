@@ -1,21 +1,32 @@
-# Deprem Haritası — Web Sitesi
+# Deprem Haritası - Anlık Deprem Takibi
 
-**Deprem Haritası** iOS uygulamasının tanıtım, gizlilik politikası ve kullanım koşulları web sitesi.
+![Deprem Haritası](assets/icon.png)
+
+> **AFAD ve Kandilli kayıtlarını tek, sade bir arayüzde birleştirir; 3.0 ve üzeri depremleri uygulama kapalıyken bile bildirir.**
+
+[![App Store'dan İndirin](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/app/id6755038692)
 
 ## Özellikler
 
-- **Anlık 3.0+ Push Bildirimleri:** Uygulama kapalıyken bile 3.0 ve üzeri depremler Apple APNs üzerinden kilit ekranına düşer.
-- **AFAD ve Kandilli Birleşik Veri:** İki kurumun aynı deprem için yayınladığı mükerrer kayıtlar tekilleştirilir.
-- **Kümelenmiş İnteraktif Harita:** Yoğun bölgelerdeki sarsıntılar okunaklı kümeler halinde gruplanır.
-- **İstatistikler:** Toplam deprem, 3.0+ sayısı, büyüklük dağılımı ve en hareketli iller.
-- **Konum İzni Gerektirmez:** GPS veya konum verisi istemez.
+- **Anlık 3.0+ bildirimler**: Uygulama tamamen kapalı olsa bile 3.0 ve üzeri yeni depremler Apple Push Notification servisi üzerinden kilit ekranınıza düşer.
+- **AFAD ve Kandilli birleşik veri**: İki kurumun aynı deprem için yayımladığı mükerrer kayıtlar otomatik olarak birleştirilir; her iki ölçümü tek satırda görürsünüz.
+- **Kümelenmiş interaktif harita**: Yoğun sarsıntı yaşanan bölgelerde üst üste binen işaretçiler akıllı kümeler halinde gruplanır; büyüklüğe göre renk kodlanır.
+- **İstatistikler ve bölge analizi**: Toplam deprem sayısı, 3.0+ sarsıntı adedi, büyüklük dağılımı ve en hareketli iller tek ekranda özetlenir.
+- **Konum izni gerektirmez**: Uygulama konum verinize erişmez, GPS izni istemez ve arka planda pilinizi tüketmez.
+- **Hızlı detay ve paylaşım**: Odak derinliği, koordinat kopyalama, Apple Haritalar'da açma ve tek dokunuşla deprem bilgisi paylaşımı.
 
-## Sayfalar
+## Ekran Görüntüleri
 
-- `index.html` — Tanıtım sayfası
-- `privacy-policy.html` — Gizlilik Politikası
-- `terms-and-conditions.html` — Kullanım Koşulları
+<p align="center">
+  <img src="assets/screen-1.png" alt="Büyüklüğe göre renklendirilmiş son depremler listesi" width="23%">
+  <img src="assets/screen-2.png" alt="Türkiye haritasında kümelenmiş deprem işaretçileri" width="23%">
+  <img src="assets/screen-3.png" alt="Büyüklük, derinlik ve konum bilgisiyle deprem detayı" width="23%">
+  <img src="assets/screen-4.png" alt="Kilit ekranında yeni deprem bildirimi" width="23%">
+</p>
 
-## Destek
+## Yasal ve Destek
 
-Geri bildirim veya destek için: [sevinc.aeren@gmail.com](mailto:sevinc.aeren@gmail.com)
+- [Tanıtım Sayfası](index.html)
+- [Gizlilik Politikası](privacy-policy.html)
+- [Kullanım Koşulları](terms-and-conditions.html)
+- **İletişim**: [sevinc.aeren@gmail.com](mailto:sevinc.aeren@gmail.com)
